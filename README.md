@@ -7,6 +7,9 @@
 ## Demo Video
 [Click here to watch the demo](https://youtu.be/GnAdvc3QOS8)
 
+## GitHub Repository
+[https://github.com/EbenezerOppong4127/Quiz_Game](https://github.com/EbenezerOppong4127/Quiz_Game)
+
 ## Overview
 This is a Node.js terminal-based trivia quiz game that tests players across six categories: Geography, Science, Technology, Literature, Math, and History. Players choose a category, answer multiple-choice questions, and earn bonus points through correct-answer streaks calculated using a recursive factorial function. The game displays colored output using the chalk library and loops until the player decides to quit.
 

@@ -1,0 +1,14 @@
+{
+  "name": "javascript-quiz-game",
+  "version": "1.0.0",
+  "description": "A Node.js terminal quiz game for CSE 310",
+  "main": "quiz.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node quiz.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "readline-sync": "^1.4.10"
+  }
+}

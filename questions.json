@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "choices": ["A. London", "B. Berlin", "C. Paris", "D. Madrid"],
+    "answer": "C",
+    "category": "Geography"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "choices": ["A. Venus", "B. Jupiter", "C. Saturn", "D. Mars"],
+    "answer": "D",
+    "category": "Science"
+  },
+  {
+    "question": "Who wrote the play 'Romeo and Juliet'?",
+    "choices": ["A. Charles Dickens", "B. William Shakespeare", "C. Mark Twain", "D. Jane Austen"],
+    "answer": "B",
+    "category": "Literature"
+  },
+  {
+    "question": "What does 'HTTP' stand for?",
+    "choices": ["A. HyperText Transfer Protocol", "B. High Tech Transmission Process", "C. Hyper Transfer Text Program", "D. Home Tool Transfer Protocol"],
+    "answer": "A",
+    "category": "Technology"
+  },
+  {
+    "question": "What is 12 x 12?",
+    "choices": ["A. 132", "B. 144", "C. 124", "D. 148"],
+    "answer": "B",
+    "category": "Math"
+  },
+  {
+    "question": "In which year did World War II end?",
+    "choices": ["A. 1942", "B. 1948", "C. 1945", "D. 1950"],
+    "answer": "C",
+    "category": "History"
+  },
+  {
+    "question": "Which continent is the Sahara Desert located on?",
+    "choices": ["A. Asia", "B. South America", "C. Australia", "D. Africa"],
+    "answer": "D",
+    "category": "Geography"
+  },
+  {
+    "question": "What is the chemical symbol for water?",
+    "choices": ["A. WA", "B. HO", "C. H2O", "D. OX"],
+    "answer": "C",
+    "category": "Science"
+  },
+  {
+    "question": "What programming language is known as the 'language of the web' for front-end?",
+    "choices": ["A. Python", "B. Java", "C. JavaScript", "D. C++"],
+    "answer": "C",
+    "category": "Technology"
+  },
+  {
+    "question": "What is the value of Pi rounded to two decimal places?",
+    "choices": ["A. 3.14", "B. 3.41", "C. 3.12", "D. 3.16"],
+    "answer": "A",
+    "category": "Math"
+  }
+]
